@@ -1,0 +1,171 @@
+{
+  "patient_id": "example-01",
+  "rule_id": "R-gdm-fpg",
+  "cutoff": "2024-06-15",
+  "question_stem": "患者于 2024-06-15 产科门诊随访。结合该时点及此前的空腹血糖记录，以下哪一项最符合当前妊娠期糖尿病相关处置？",
+  "options": [
+    "A. 仅生活方式指导，暂不启动胰岛素",
+    "B. 诊断妊娠期糖尿病并启动饮食运动管理",
+    "C. 立即终止妊娠",
+    "D. 无需复查，按正常产检随访"
+  ],
+  "ehr": {
+    "patient_id": "example-01",
+    "maternal_age": 32,
+    "gravidity": 2,
+    "parity": 1,
+    "delivery_mode": "",
+    "bmi": 24.5,
+    "height_cm": 160,
+    "pre_pregnancy_weight_kg": 63,
+    "miscarriage_count": 0,
+    "csection_count": 0,
+    "preterm_count": 0,
+    "risk_color": "黄色",
+    "risk_text": "",
+    "total_events": 8,
+    "event_type_counts": {
+      "vital": 5,
+      "lab": 2,
+      "note": 1
+    },
+    "events": {
+      "vital": [
+        {
+          "event_id": "E|example-01|0|1",
+          "time": "2024-03-01",
+          "day_index": 0,
+          "ga_days": 84,
+          "event_type": "vital",
+          "event_name": "初诊建卡",
+          "name": "收缩压",
+          "value_text": "118.0",
+          "value_num": 118.0,
+          "unit": "mmHg",
+          "search_text": "初诊建卡 收缩压 118.0 mmHg"
+        },
+        {
+          "event_id": "E|example-01|1|1",
+          "time": "2024-04-12",
+          "day_index": 42,
+          "ga_days": 126,
+          "event_type": "vital",
+          "event_name": "产检",
+          "name": "收缩压",
+          "value_text": "116.0",
+          "value_num": 116.0,
+          "unit": "mmHg",
+          "search_text": "产检 收缩压 116.0 mmHg"
+        },
+        {
+          "event_id": "E|example-01|1|2",
+          "time": "2024-04-12",
+          "day_index": 42,
+          "ga_days": 126,
+          "event_type": "vital",
+          "event_name": "产检",
+          "name": "胎心率",
+          "value_text": "145",
+          "value_num": 145.0,
+          "unit": "次/分",
+          "search_text": "产检 胎心率 145 次/分"
+        },
+        {
+          "event_id": "E|example-01|2|1",
+          "time": "2024-05-24",
+          "day_index": 84,
+          "ga_days": 168,
+          "event_type": "vital",
+          "event_name": "产检",
+          "name": "收缩压",
+          "value_text": "120.0",
+          "value_num": 120.0,
+          "unit": "mmHg",
+          "search_text": "产检 收缩压 120.0 mmHg"
+        },
+        {
+          "event_id": "E|example-01|2|2",
+          "time": "2024-05-24",
+          "day_index": 84,
+          "ga_days": 168,
+          "event_type": "vital",
+          "event_name": "产检",
+          "name": "体重",
+          "value_text": "68.0",
+          "value_num": 68.0,
+          "unit": "kg",
+          "search_text": "产检 体重 68.0 kg"
+        }
+      ],
+      "lab": [
+        {
+          "event_id": "E|example-01|2|3",
+          "time": "2024-05-24",
+          "day_index": 84,
+          "ga_days": 168,
+          "event_type": "lab",
+          "event_name": "血常规",
+          "name": "血红蛋白",
+          "value_text": "118",
+          "value_num": 118.0,
+          "unit": "g/L",
+          "search_text": "血常规 血红蛋白 118 g/L 参考值: 110-150"
+        },
+        {
+          "event_id": "E|example-01|3|1",
+          "time": "2024-06-15",
+          "day_index": 106,
+          "ga_days": 190,
+          "event_type": "lab",
+          "event_name": "空腹血糖",
+          "name": "空腹血糖",
+          "value_text": "5.4",
+          "value_num": 5.4,
+          "unit": "mmol/L",
+          "search_text": "空腹血糖 5.4 mmol/L 参考值: 3.9-6.1"
+        }
+      ],
+      "note": [
+        {
+          "event_id": "E|example-01|1|3",
+          "time": "2024-04-12",
+          "day_index": 42,
+          "ga_days": 126,
+          "event_type": "note",
+          "event_name": "产检记录",
+          "name": "产检记录",
+          "value_text": "常规产检，诉无不适，胎心正常。本示例仅保留建卡后两次随访摘要，其余检验与文书已省略。",
+          "value_num": null,
+          "unit": "",
+          "search_text": "产检记录 常规产检 胎心正常"
+        }
+      ]
+    }
+  },
+  "_answer": {
+    "gold_option": "诊断妊娠期糖尿病并启动饮食运动管理",
+    "gold_letter": "B",
+    "level": "L1",
+    "level_reason": "示例题：空腹血糖达妊娠期糖尿病诊断阈值。",
+    "support_evidence": [
+      "2024-06-15 空腹血糖 5.4 mmol/L"
+    ],
+    "rule_id": "R-gdm-fpg",
+    "branch": "example",
+    "category": "GDM",
+    "precise_scrub_targets": [
+      {
+        "date": "2024-06-15",
+        "event_type": "dx",
+        "match_hint": "妊娠期糖尿病",
+        "reason": "直接泄漏诊断，属于答案关键信息"
+      },
+      {
+        "date": "2024-06-15",
+        "event_type": "note",
+        "match_hint": "饮食运动管理",
+        "reason": "直接泄漏处置医嘱，属于答案关键信息"
+      }
+    ]
+  }
+}

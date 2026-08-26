@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "mode": "text",
+    "model": "example-model",
+    "thinking": false,
+    "sampling_params": {
+      "temperature": 0.0
+    },
+    "total": 1,
+    "correct": 1,
+    "accuracy": 100.0,
+    "by_level": {
+      "L1": {
+        "total": 1,
+        "correct": 1,
+        "accuracy": 100.0
+      }
+    },
+    "total_tokens": 860,
+    "timestamp": "20240615_120000",
+    "raw_file": ""
+  },
+  "results": [
+    {
+      "exam_id": "example-01_R-gdm-fpg",
+      "patient_id": "example-01",
+      "gold": "B",
+      "level": "L1",
+      "chosen_option": "B",
+      "correct": true,
+      "attempt": 1,
+      "reasoning": "2024-06-15 空腹血糖为 5.4 mmol/L，已达到妊娠期糖尿病诊断阈值。应确立 GDM 诊断并启动饮食运动管理，暂无胰岛素指征，也不宜终止妊娠或按普通产检随访。",
+      "ehr_chars": 420,
+      "tokens": {
+        "input": 780,
+        "output": 80,
+        "total": 860
+      }
+    }
+  ]
+}
